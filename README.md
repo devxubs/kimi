@@ -23,3 +23,4 @@ npm run typecheck
 - Assets load from `https://storage.getlayers.ai/assets/kimi-04a9449ab2/`. A failed asset shows a banner naming the URL.
 - The 900-point circuit path is resampled at 3-unit steps from `LAP_CENTRELINE` (its length matches the specified 4805.57 exactly).
 - The white track under the lap is the centreline stroked at 10 map-units (the designer's variable-width ribbon path was not carried over).
+# kimi
